@@ -3,7 +3,7 @@
 [Docker hub](https://hub.docker.com)
 
 ## How-to: create a docker file launching a Python script
-(parts from [Python docker library readme])(https://github.com/docker-library/docs/blob/master/python/README.md)
+(parts from [Python docker library readme](https://github.com/docker-library/docs/blob/master/python/README.md))
 In a directory, create files : 
 * helloworld.py :  `print "Hello, World!" `
 

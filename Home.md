@@ -31,7 +31,7 @@ $ docker build -t github_retriever_app .
 ```run docker
 $ docker run -e token=2je8dje98ekje0ekje0je... github_retriever_app `
 ```
-* RUN DOCKER and get file :
+* RUN DOCKER and get file
 ```run docker get file
 $ docker run -e token=... -v `pwd`/../csv_data:/usr/src/app/csv_data github_retriever_app``
 ```
@@ -39,7 +39,12 @@ $ docker run -e token=... -v `pwd`/../csv_data:/usr/src/app/csv_data github_retr
 * BUILD DOCKER
 ``` build docker
 $ docker build -t jira_retriever_app .
+```
 * RUN DOCKER
+```
 `$ docker run jira_retriever_app`
-To get file :
-``$ docker run -v `pwd`/../csv_data:/usr/src/app/csv_data jira_retriever_app``
+```
+*To get file
+```run docker get file
+$ docker run -v `pwd`/../csv_data:/usr/src/app/csv_data jira_retriever_app
+```

@@ -50,7 +50,8 @@ $ docker run -v `pwd`/../csv_data:/usr/src/app/csv_data jira_retriever_app
 ```
 
 ### Docker commands
-* stop all containers
+* stop all containers:
+
 `$ docker kill $(docker ps -q)`
 
 * remove all containers

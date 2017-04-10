@@ -33,7 +33,7 @@ $ docker run -e token=2je8dje98ekje0ekje0je... github_retriever_app `
 ```
 * RUN DOCKER and get file
 ```run docker get file
-$ docker run -e token=... -v `pwd`/../csv_data:/usr/src/app/csv_data github_retriever_app``
+$ docker run -e token=... -v `pwd`/../csv_data:/usr/src/app/csv_data github_retriever_app
 ```
 ### Jira retriever
 * BUILD DOCKER

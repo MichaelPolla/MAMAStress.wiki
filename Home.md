@@ -24,7 +24,10 @@ $ docker run -it --rm --name my-running-app my-python-app
 ## Important command line in the project
 
 ### Build and run all services
-* In directory Dockers, make this command
+* In directory Dockers, make this commands in this order:
+``` export
+$ export TOKEN=yourgithubtoken
+```
 ```docker-compose up
 $ docker-compose up
 ```

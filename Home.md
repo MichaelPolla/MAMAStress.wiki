@@ -24,8 +24,8 @@ $ docker run -it --rm --name my-running-app my-python-app
 ##Important command line in the project
 ### Github retriever
 * BUILD DOCKER
-
-$ docker build -t github_retriever_app .
+```$ docker build -t github_retriever_app .
+```
 * RUN DOCKER
 `$ docker run -e token=2je8dje98ekje0ekje0je... github_retriever_app `
 To get file :

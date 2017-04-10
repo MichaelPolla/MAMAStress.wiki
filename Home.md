@@ -20,3 +20,19 @@ Then build and run the Docker image:
 $ docker build -t my-python-app .
 $ docker run -it --rm --name my-running-app my-python-app
 ```
+
+## Github retriever
+### # BUILD DOCKER
+$ docker build -t github_retriever_app .
+### RUN DOCKER
+`$ docker run -e token=2je8dje98ekje0ekje0je... github_retriever_app `
+To get file :
+``$ docker run -e token=... -v `pwd`/../csv_data:/usr/src/app/csv_data github_retriever_app``
+
+## Jira retriever
+### # BUILD DOCKER
+$ docker build -t jira_retriever_app .
+### RUN DOCKER
+`$ docker run jira_retriever_app`
+To get file :
+``$ docker run -v `pwd`/../csv_data:/usr/src/app/csv_data jira_retriever_app``

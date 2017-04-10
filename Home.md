@@ -42,7 +42,7 @@ $ docker build -t jira_retriever_app .
 ```
 * run
 ```
-`$ docker run jira_retriever_app`
+$ docker run jira_retriever_app`
 ```
 * run and export file
 ```run docker get file

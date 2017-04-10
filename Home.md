@@ -24,13 +24,17 @@ $ docker run -it --rm --name my-running-app my-python-app
 ##Important command line in the project
 ### Github retriever
 * BUILD DOCKER
-```$ docker build -t github_retriever_app .
+```build docker
+$ docker build -t github_retriever_app .
 ```
 * RUN DOCKER
-`$ docker run -e token=2je8dje98ekje0ekje0je... github_retriever_app `
-To get file :
-``$ docker run -e token=... -v `pwd`/../csv_data:/usr/src/app/csv_data github_retriever_app``
-
+```run docker
+$ docker run -e token=2je8dje98ekje0ekje0je... github_retriever_app `
+```
+* RUN DOCKER and get file :
+```run docker get file
+$ docker run -e token=... -v `pwd`/../csv_data:/usr/src/app/csv_data github_retriever_app``
+```
 ### Jira retriever
 * BUILD DOCKER
 $ docker build -t jira_retriever_app .

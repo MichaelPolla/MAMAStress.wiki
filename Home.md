@@ -48,3 +48,13 @@ $ docker run jira_retriever_app`
 ```run docker get file
 $ docker run -v `pwd`/../csv_data:/usr/src/app/csv_data jira_retriever_app
 ```
+
+### Docker commands
+*stop all containers
+`$ docker kill $(docker ps -q)`
+
+*remove all containers
+`$ docker rm $(docker ps -a -q)`
+
+*remove all docker images
+`$ docker rmi $(docker images -q)`

@@ -22,6 +22,13 @@ $ docker run -it --rm --name my-running-app my-python-app
 ```
 
 ## Important command line in the project
+
+### Build and run all services
+*In directory Dockers, make this command
+```docker-compose up
+$ docker-compose up
+```
+
 ### Github retriever
 * build
 ```build docker

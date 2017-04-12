@@ -61,7 +61,10 @@ $ docker run -v `pwd`/../csv_data:/usr/src/app/csv_data jira_retriever_app
 
 ### Docker commands
 * stop all containers: `$ docker kill $(docker ps -q)`
-
 * remove all containers: `$ docker rm $(docker ps -a -q)`
-
 * remove all docker images : `$ docker rmi $(docker images -q)`
+
+### Change project target
+* change github repo : `$ export GITHUB_REPO="spring-projects/spring-amqp"`
+* change jira project : `$ export JIRA_PROJECT="AMQP"`
+* change jira api server : `$ export JIRA_SERVER="https://jira.spring.io"`
